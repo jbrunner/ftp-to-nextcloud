@@ -3,7 +3,7 @@ module github.com/jbrunner/ftp-to-nextcloud
 go 1.26.0
 
 require (
-	github.com/fclairamb/ftpserverlib v0.35.0
+	github.com/fclairamb/ftpserverlib v0.35.1
 	github.com/spf13/afero v1.16.1
 	github.com/studio-b12/gowebdav v0.13.0
 )
